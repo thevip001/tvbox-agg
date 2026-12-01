@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "fbab1667-8250-44e4-a717-3543939d9bdb",
-  "generatedAt": "2026-11-30T02:03:37.465Z",
+  "runId": "229cca3f-bf7e-420c-bba7-7374c281030d",
+  "generatedAt": "2026-12-01T09:36:54.859Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 132,
+        "available": 136,
         "selected": 2
       },
       "js": {
-        "available": 148,
+        "available": 154,
         "selected": 2
       },
       "jar": {
-        "available": 1259,
+        "available": 1107,
         "selected": 2
       }
     },
@@ -31,26 +31,26 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_072ac748bfe2",
-      "name": "枝枝影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/枝枝影视.py",
+      "key": "wzxxcz_65d382ea81e6",
+      "name": "1234影视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/1234影视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "wzxxcz_217794c4c451",
-      "name": "金牌蓝兔子",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/金牌蓝兔子.py",
+      "key": "wzxxcz_88e47b655247",
+      "name": "OK看剧网",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/OK看剧网.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "js_007",
-      "name": "🕵‍┃特工┃影视",
+      "key": "奇优",
+      "name": " 🍩┃奇优┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -58,8 +58,8 @@
     },
     {
       "category": "js",
-      "key": "dr_360影视",
-      "name": "📺┃360(官) ",
+      "key": "js_骚火电影",
+      "name": "🔥┃骚火┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "csp_Anime1",
-      "name": "🌸┃日本┃动漫",
-      "api": "csp_Anime1",
+      "key": "csp_SP33",
+      "name": "📺三三┃解析",
+      "api": "csp_SP33",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "csp_Ying",
-      "name": "💮┃樱花┃动漫",
-      "api": "csp_Ying",
+      "key": "csp_Yj1211",
+      "name": "📽️网红┃直播",
+      "api": "csp_Yj1211",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 270
+  "elapsedMs": 63
 }

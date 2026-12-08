@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "ad7c029f-f499-4ec1-b739-01d12f4ed9b0",
-  "generatedAt": "2026-12-07T01:49:12.982Z",
+  "runId": "f96bd1b0-6da2-4fe9-b893-e8f9d2ff9cca",
+  "generatedAt": "2026-12-08T06:59:21.739Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -16,11 +16,11 @@
         "selected": 2
       },
       "js": {
-        "available": 158,
+        "available": 143,
         "selected": 2
       },
       "jar": {
-        "available": 1272,
+        "available": 1156,
         "selected": 2
       }
     },
@@ -31,26 +31,26 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_0f3f79d2fbe7",
-      "name": "极速追剧",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/极速追剧.py",
+      "key": "wzxxcz_a2bce5b5d0c8",
+      "name": "分享央视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/分享央视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "wzxxcz_65d382ea81e6",
-      "name": "1234影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/1234影视.py",
+      "key": "wzxxcz_7e26c1c3ed88",
+      "name": "四级老片",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/四级老片.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "虎牙直播js",
-      "name": "🐯┃虎牙┃直播",
+      "key": "奇优",
+      "name": " 🍩┃奇优┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "苹果",
-      "name": "🍎┃苹果┃IJK",
-      "api": "csp_LiteApple",
+      "key": "YGP",
+      "name": "🚀┃叨观┃新片",
+      "api": "csp_YGP",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "push_agent",
-      "name": "🛴手机┃推送",
-      "api": "csp_Push",
+      "key": "alllive",
+      "name": "📽️┃一直播┃LIVE",
+      "api": "csp_Alllive",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 43
+  "elapsedMs": 58
 }

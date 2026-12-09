@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 14:58",
+ "updated": "2026-12-09 12:47",
  "entries": [
   {
    "url": "http://肥猫.net/tv",
@@ -50,10 +50,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://www.饭太硬.cc/tv",
@@ -67,10 +67,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://www.饭太硬.xyz/tv",
@@ -94,10 +94,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://9280.kstore.vip/newwex.json",
@@ -112,10 +112,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://new.王二小放牛娃.top",
@@ -127,10 +127,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.liucn.cc/box/m.json",
@@ -144,10 +144,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://szyyds.cn/tv/x.json",
@@ -162,12 +162,12 @@
    "weight": 3,
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
-   "fails": 1,
+   "fails": 0,
    "lastErr": "AggregateError",
-   "lastOk": "2026-12-07T01:48:21.059Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tv.nxog.top/m/",
@@ -205,10 +205,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/接口.json",
@@ -220,10 +220,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/接口-remote.json",
@@ -270,10 +270,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 522"
   },
   {
@@ -287,10 +287,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tvbox.王二小放牛娃.top",
@@ -305,10 +305,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.yingm.cc/dm/dm.json",
@@ -322,10 +322,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://home.jundie.top:81/top98.json",
@@ -340,10 +340,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
@@ -368,10 +368,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://tv.菜妮丝.top",
@@ -383,10 +383,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 522"
   },
   {
@@ -401,10 +401,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://dxawi.github.io/0/0.json",
@@ -416,10 +416,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
@@ -432,10 +432,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
@@ -447,10 +447,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.252035.xyz/z/FongMi.json",
@@ -463,10 +463,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
@@ -478,10 +478,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
@@ -505,10 +505,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://9763.kstore.vip/aowu.json",
@@ -521,10 +521,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "连接超时"
   },
   {
@@ -537,10 +537,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://pastebin.com/raw/gtbKvnE1",
@@ -552,10 +552,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/dc",
@@ -567,10 +567,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/yh",
@@ -582,10 +582,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://9877.kstore.space/AnotherDS/api.json",
@@ -988,10 +988,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://fty.333232.xyz/tv",
@@ -1004,10 +1004,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-fty.json",
@@ -1030,10 +1030,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/摸鱼.json",
@@ -1045,10 +1045,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://6800.kstore.vip/fish.json",
@@ -1061,10 +1061,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
@@ -1076,10 +1076,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/王二小.json",
@@ -1091,10 +1091,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tv.999888987.xyz/",
@@ -1106,10 +1106,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tv.999888123.xyz/",
@@ -1121,10 +1121,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-wxe.json",
@@ -1147,10 +1147,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-n2.json",
@@ -1173,10 +1173,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://9280.kstore.space/aiwex.json",
@@ -1189,10 +1189,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://ai.xn--4kq62z5rby2qupq9ub.top/",
@@ -1204,11 +1204,11 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
    "lastErr": "AggregateError",
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
@@ -1220,10 +1220,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://new.999888123.xyz/",
@@ -1235,10 +1235,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://new.999888987.xyz/",
@@ -1250,10 +1250,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://124.71.19.220/c/1",
@@ -1265,10 +1265,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://700sjro44343.vicp.fun/240731/one/",
@@ -1280,10 +1280,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/挺好.json",
@@ -1295,10 +1295,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://ztha.top/TVBox/thdjk.json",
@@ -1312,10 +1312,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://boluo.live",
@@ -1350,10 +1350,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://700sjro44343.vicp.fun/vip/2505/qiezi/duo.txt",
@@ -1365,10 +1365,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://cnb.cool/fish2035/xs/-/git/raw/main/api.json",
@@ -1380,10 +1380,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/潇洒.json",
@@ -1395,10 +1395,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/xiaosha.json",
@@ -1422,10 +1422,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/小马.json",
@@ -1437,10 +1437,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-xiaoma.json",
@@ -1463,10 +1463,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://tv.203511.xyz/0821.json",
@@ -1478,10 +1478,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/集多.json",
@@ -1504,10 +1504,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-aowu.json",
@@ -1530,10 +1530,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/周J.json",
@@ -1545,10 +1545,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/小米.json",
@@ -1560,10 +1560,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/菜妮丝.json",
@@ -1575,10 +1575,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-cns.json",
@@ -1590,10 +1590,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/东篱.json",
@@ -1605,10 +1605,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://0.12yue.de5.net/tvbox/聚玩.json",
@@ -1620,10 +1620,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://47.96.82.41:5188/api.json",
@@ -1635,10 +1635,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://qist.wyfc.qzz.io/jsm.json",
@@ -1650,10 +1650,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/wex",
@@ -1666,10 +1666,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jijietvbox.lol/jieluntan-jinyu.json",
@@ -1681,10 +1681,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
@@ -11994,7 +11994,8 @@
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https:/ppxzy.net/$$$null",
    "key": "g/qist/tvbox/master/lib/token.json$$$https:/ppxzy.net/$$$null",
    "sources": [
-    "聚合去重仓·全量"
+    "聚合去重仓·全量",
+    "聚合去重仓·精选"
    ],
    "fails": 3,
    "lastSeen": "2026-11-21T08:15:16.987Z",
@@ -12160,7 +12161,8 @@
    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json$$$https:/www.meijumi.xyz/$$$null$$$1",
    "key": "g/gaotianliuyun/gao/master/lib/token.json$$$https:/www.meijumi.xyz/$$$null$$$1",
    "sources": [
-    "聚合去重仓·全量"
+    "聚合去重仓·全量",
+    "聚合去重仓·精选"
    ],
    "fails": 3,
    "lastSeen": "2026-11-21T08:15:16.987Z",
@@ -16137,8 +16139,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16152,8 +16154,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16167,8 +16169,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16204,8 +16206,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16219,8 +16221,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
    "lastErr": "HTTP 524"
@@ -16247,10 +16249,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 522"
   },
   {
@@ -16263,8 +16265,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
    "lastErr": "HTTP 522"
@@ -16279,8 +16281,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16306,8 +16308,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16376,8 +16378,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16392,10 +16394,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://9877.kstore.space/sun.json",
@@ -16407,8 +16409,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
    "lastErr": "连接超时"
@@ -16493,8 +16495,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16532,8 +16534,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16548,8 +16550,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16575,10 +16577,10 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "http://tjf1100.serv00.net",
@@ -16590,8 +16592,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16605,8 +16607,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16621,8 +16623,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16636,8 +16638,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16662,8 +16664,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16688,8 +16690,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16703,8 +16705,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16741,8 +16743,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16756,8 +16758,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16793,8 +16795,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16808,8 +16810,8 @@
    "firstSeen": "2026-11-21T07:22:56.709Z",
    "lastSeen": "2026-11-21T08:15:16.987Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -16957,10 +16959,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://hb.xyyh.online/tvbox",
@@ -17130,10 +17132,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/fm",
@@ -17145,10 +17147,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/pg",
@@ -17160,10 +17162,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/duo",
@@ -17175,10 +17177,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/dongli",
@@ -17212,10 +17214,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/zx",
@@ -17227,10 +17229,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "JSON 解析失败"
   },
   {
@@ -17243,10 +17245,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/newwex",
@@ -17258,10 +17260,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/hjm",
@@ -17273,10 +17275,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/xhb",
@@ -17299,10 +17301,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/aowu",
@@ -17314,10 +17316,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/fuma",
@@ -17329,10 +17331,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/dl",
@@ -17355,10 +17357,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/nb",
@@ -17370,10 +17372,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/dmc",
@@ -17385,10 +17387,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/gtly",
@@ -17411,10 +17413,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/sepd",
@@ -17437,10 +17439,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://xn--s6wu47g.v.nxog.top/apia.php?id=1",
@@ -17507,10 +17509,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://www.iyouhun.com/tv/xs",
@@ -17577,10 +17579,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
@@ -17593,10 +17595,10 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://ghproxy.net/https://raw.githubusercontent.com/maoystv/6/main/001.json",
@@ -17609,11 +17611,11 @@
    "firstSeen": "2026-11-21T07:41:40.099Z",
    "lastSeen": "2026-11-21T08:15:16.992Z",
    "fails": 0,
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0,
    "lastErr": "AggregateError",
-   "lastTried": "2026-12-08T06:58:25.958Z"
+   "lastTried": "2026-12-09T04:47:26.024Z"
   },
   {
    "url": "https://raw.githubusercontent.com/TheFactoryX/screen-tests/main/apilinks.txt",
@@ -19319,8 +19321,8 @@
    "firstSeen": "2026-11-21T12:22:16.873Z",
    "lastSeen": "2026-11-21T12:22:16.873Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21054,8 +21056,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21069,8 +21071,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21084,8 +21086,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21110,8 +21112,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21125,8 +21127,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21140,8 +21142,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21155,8 +21157,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21170,8 +21172,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21185,8 +21187,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21200,8 +21202,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21215,8 +21217,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21230,8 +21232,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21256,8 +21258,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21271,8 +21273,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21297,8 +21299,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21312,8 +21314,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21371,8 +21373,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21397,8 +21399,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21434,8 +21436,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21515,8 +21517,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21530,8 +21532,8 @@
    "firstSeen": "2026-11-22T05:11:04.859Z",
    "lastSeen": "2026-11-22T05:11:04.859Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -21875,8 +21877,8 @@
    "firstSeen": "2026-11-22T06:43:28.414Z",
    "lastSeen": "2026-11-22T06:43:28.414Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -22364,8 +22366,8 @@
    "firstSeen": "2026-11-23T05:57:21.308Z",
    "lastSeen": "2026-11-23T05:57:21.308Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -26110,8 +26112,8 @@
    "firstSeen": "2026-11-28T02:19:01.142Z",
    "lastSeen": "2026-11-28T02:19:01.142Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -26510,8 +26512,8 @@
    "firstSeen": "2026-11-29T00:52:08.626Z",
    "lastSeen": "2026-11-29T00:52:08.626Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -26800,9 +26802,9 @@
    "firstSeen": "2026-11-30T01:41:05.060Z",
    "lastSeen": "2026-11-30T01:41:05.060Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -27939,8 +27941,8 @@
    "firstSeen": "2026-12-02T16:16:01.956Z",
    "lastSeen": "2026-12-02T16:16:01.956Z",
    "fails": 0,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastOk": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
    "sites": 0,
    "lives": 0
   },
@@ -28586,12 +28588,10 @@
     "聚合去重仓·精选",
     "聚合去重仓·全量"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 403"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://libviobd.com",
@@ -28600,12 +28600,10 @@
     "聚合去重仓·精选",
     "聚合去重仓·全量"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 403"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/apilinks.txt",
@@ -28613,12 +28611,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/api_list.json",
@@ -28626,12 +28622,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/tvboxapilinks.txt",
@@ -28639,12 +28633,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/apilinks.json",
@@ -28652,12 +28644,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/config.json",
@@ -28665,12 +28655,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/shileyuan2/Xiuchang/main/api.json",
@@ -28678,12 +28666,10 @@
    "sources": [
     "GitHub·shileyuan2/Xiuchang"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/apilinks.txt",
@@ -28691,12 +28677,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/api_list.json",
@@ -28704,12 +28688,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/tvboxapilinks.txt",
@@ -28717,12 +28699,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/apilinks.json",
@@ -28730,12 +28710,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/config.json",
@@ -28743,12 +28721,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://raw.githubusercontent.com/qdpdwjx/XX/main/api.json",
@@ -28756,12 +28732,10 @@
    "sources": [
     "GitHub·qdpdwjx/XX"
    ],
-   "weight": 2,
-   "firstSeen": "2026-12-06T01:19:05.291Z",
-   "lastSeen": "2026-12-06T01:19:05.291Z",
    "fails": 3,
-   "lastTried": "2026-12-08T06:58:25.958Z",
-   "lastErr": "HTTP 404"
+   "lastSeen": "2026-12-06T01:19:05.291Z",
+   "weight": 2,
+   "blocked": true
   },
   {
    "url": "https://freetv.us.ci/live.m3u",
@@ -28772,8 +28746,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "JSON 解析失败"
   },
   {
@@ -28785,8 +28759,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "未找到 sites / lives / urls 字段"
   },
   {
@@ -28798,8 +28772,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28811,8 +28785,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28824,8 +28798,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28837,8 +28811,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28850,8 +28824,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28863,8 +28837,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28876,8 +28850,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28889,8 +28863,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28902,8 +28876,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28915,8 +28889,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28928,8 +28902,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28941,8 +28915,8 @@
    "weight": 2,
    "firstSeen": "2026-12-07T01:32:35.926Z",
    "lastSeen": "2026-12-07T01:32:35.926Z",
-   "fails": 2,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 3,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28954,8 +28928,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28967,8 +28941,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28980,8 +28954,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -28993,8 +28967,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29006,8 +28980,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29019,8 +28993,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29032,8 +29006,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29045,8 +29019,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29058,8 +29032,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29071,8 +29045,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29084,8 +29058,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29097,8 +29071,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29110,8 +29084,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29123,8 +29097,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29136,8 +29110,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29149,8 +29123,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29162,8 +29136,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29175,8 +29149,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29188,8 +29162,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29201,8 +29175,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29214,8 +29188,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29227,8 +29201,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29240,8 +29214,8 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
-   "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   },
   {
@@ -29253,8 +29227,508 @@
    "weight": 2,
    "firstSeen": "2026-12-08T06:35:17.906Z",
    "lastSeen": "2026-12-08T06:35:17.906Z",
+   "fails": 2,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://4kzn.com",
+   "key": "4kzn.com",
+   "sources": [
+    "聚合去重仓·精选",
+    "聚合去重仓·全量"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
    "fails": 1,
-   "lastTried": "2026-12-08T06:58:25.958Z",
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "JSON 解析失败"
+  },
+  {
+   "url": "https://m.sunnafh.com",
+   "key": "m.sunnafh.com",
+   "sources": [
+    "聚合去重仓·精选",
+    "聚合去重仓·全量"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "JSON 解析失败"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/apilinks.txt",
+   "key": "g/czyy258/tvbox/main/apilinks.txt",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/api_list.json",
+   "key": "g/czyy258/tvbox/main/api_list.json",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/tvboxapilinks.txt",
+   "key": "g/czyy258/tvbox/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/apilinks.json",
+   "key": "g/czyy258/tvbox/main/apilinks.json",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/config.json",
+   "key": "g/czyy258/tvbox/main/config.json",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 0,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
+   "sites": 0,
+   "lives": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/czyy258/tvbox/main/api.json",
+   "key": "g/czyy258/tvbox/main/api.json",
+   "sources": [
+    "GitHub·czyy258/tvbox"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/apilinks.txt",
+   "key": "g/mhmdxahmd/mafly/main/apilinks.txt",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/api_list.json",
+   "key": "g/mhmdxahmd/mafly/main/api_list.json",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/tvboxapilinks.txt",
+   "key": "g/mhmdxahmd/mafly/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/apilinks.json",
+   "key": "g/mhmdxahmd/mafly/main/apilinks.json",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/config.json",
+   "key": "g/mhmdxahmd/mafly/main/config.json",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mhmdxahmd/mafly/main/api.json",
+   "key": "g/mhmdxahmd/mafly/main/api.json",
+   "sources": [
+    "GitHub·mhmdxahmd/mafly"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/apilinks.txt",
+   "key": "g/mrgaoshuiquan/live-proxy/main/apilinks.txt",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/api_list.json",
+   "key": "g/mrgaoshuiquan/live-proxy/main/api_list.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/tvboxapilinks.txt",
+   "key": "g/mrgaoshuiquan/live-proxy/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/apilinks.json",
+   "key": "g/mrgaoshuiquan/live-proxy/main/apilinks.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/config.json",
+   "key": "g/mrgaoshuiquan/live-proxy/main/config.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/live-proxy/main/api.json",
+   "key": "g/mrgaoshuiquan/live-proxy/main/api.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/live-proxy"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/apilinks.txt",
+   "key": "g/ylfeng-tvbox/tgmusic/main/apilinks.txt",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/api_list.json",
+   "key": "g/ylfeng-tvbox/tgmusic/main/api_list.json",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/tvboxapilinks.txt",
+   "key": "g/ylfeng-tvbox/tgmusic/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/apilinks.json",
+   "key": "g/ylfeng-tvbox/tgmusic/main/apilinks.json",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/config.json",
+   "key": "g/ylfeng-tvbox/tgmusic/main/config.json",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 0,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastOk": "2026-12-09T04:47:26.024Z",
+   "sites": 0,
+   "lives": 0
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/api.json",
+   "key": "g/ylfeng-tvbox/tgmusic/main/api.json",
+   "sources": [
+    "GitHub·ylfeng-tvbox/tgmusic"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/apilinks.txt",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/apilinks.txt",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/api_list.json",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/api_list.json",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/tvboxapilinks.txt",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/apilinks.json",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/apilinks.json",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/config.json",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/config.json",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/iSkyJIE/YTPlaylistPlugin/main/api.json",
+   "key": "g/iSkyJIE/YTPlaylistPlugin/main/api.json",
+   "sources": [
+    "GitHub·iSkyJIE/YTPlaylistPlugin"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/apilinks.txt",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/apilinks.txt",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/api_list.json",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/api_list.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvboxapilinks.txt",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/tvboxapilinks.txt",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/apilinks.json",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/apilinks.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/config.json",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/config.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
+   "lastErr": "HTTP 404"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/api.json",
+   "key": "g/mrgaoshuiquan/tvbox-config/main/api.json",
+   "sources": [
+    "GitHub·mrgaoshuiquan/tvbox-config"
+   ],
+   "weight": 2,
+   "firstSeen": "2026-12-09T04:24:39.727Z",
+   "lastSeen": "2026-12-09T04:24:39.727Z",
+   "fails": 1,
+   "lastTried": "2026-12-09T04:47:26.024Z",
    "lastErr": "HTTP 404"
   }
  ]

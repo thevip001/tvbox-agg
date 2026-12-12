@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "5d9b979c-e3db-4856-b7a4-3e5dca0b488f",
-  "generatedAt": "2026-12-11T10:22:56.229Z",
+  "runId": "fa2cc702-af32-4172-b79e-886ea262c1cb",
+  "generatedAt": "2026-12-12T10:40:55.004Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 118,
+        "available": 124,
         "selected": 2
       },
       "js": {
-        "available": 143,
+        "available": 142,
         "selected": 2
       },
       "jar": {
-        "available": 1146,
+        "available": 1213,
         "selected": 2
       }
     },
@@ -31,58 +31,58 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_766ea3cba634",
-      "name": "河马剧场",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/河马剧场.py",
+      "key": "wzxxcz_ec059e0ee176",
+      "name": "FoFo影院",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/FoFo影院.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "wzxxcz_65d382ea81e6",
-      "name": "1234影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/1234影视.py",
+      "key": "wzxxcz_4e850e9d91ee",
+      "name": "搜剧AI",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/搜剧AI.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "DRJS_虎牙",
-      "name": "虎牙直播(JS)",
-      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "key": "js_农民",
+      "name": "👨‍🌾┃农民┃影视",
+      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "csp_XYQBiu_斗鱼",
-      "name": "🐟┃斗鱼┃直播",
-      "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
+      "key": "虎牙直播js",
+      "name": "🐯┃虎牙┃直播",
+      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "cc_黑狐",
-      "name": "🦊┃黑狐┃影视",
-      "api": "csp_XBPQ",
+      "key": "csp_Bili_zyy",
+      "name": "🅱️┃中医┃药区",
+      "api": "csp_Bili",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "cc_评书",
-      "name": "📻┃评书┃合集",
-      "api": "csp_XBPQ",
+      "key": "本地",
+      "name": "本地存储",
+      "api": "csp_Local",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 48
+  "elapsedMs": 42
 }

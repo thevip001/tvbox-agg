@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "fab1a8e4-3aa9-4925-a83c-a9334cd4e78e",
-  "generatedAt": "2026-12-17T01:36:17.048Z",
+  "runId": "db780c82-1d39-4e53-a483-398adaecf512",
+  "generatedAt": "2026-12-17T23:35:37.853Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 137,
+        "available": 143,
         "selected": 2
       },
       "js": {
-        "available": 192,
+        "available": 215,
         "selected": 2
       },
       "jar": {
-        "available": 1325,
+        "available": 1294,
         "selected": 2
       }
     },
@@ -31,58 +31,58 @@
   "results": [
     {
       "category": "py",
-      "key": "白洋影院",
-      "name": "💝分享白洋",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/白洋影院.py",
+      "key": "wzxxcz_1c6b0fd055d7",
+      "name": "可可影视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/可可影视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "py_R星精选",
-      "name": "R星精选",
-      "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/PY/R星精选.py",
+      "key": "wzxxcz_7bb10bb4d4d4",
+      "name": "小苹果APP",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/app/小苹果APP.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "tuxiaobei_open",
-      "name": "兔小贝[cat]",
-      "api": "https://dxawi.github.io/0/cat/tuxiaobei_open.js",
+      "key": "js_007",
+      "name": "🕵‍┃特工┃影视",
+      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
-      "reason": "JS site has no downloadable ext rule"
+      "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "drpy_js_酷云77",
-      "name": "影视•酷云77[js]",
-      "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/js/酷云77.js",
-      "status": "runtime-uncertain",
-      "errorType": "audit-preparation-failed",
-      "reason": "JS site has no downloadable ext rule"
-    },
-    {
-      "category": "jar",
-      "key": "KuaiShou",
-      "name": "🌇｜快手｜直播",
-      "api": "csp_KuaiShou",
+      "key": "js_农民",
+      "name": "👨‍🌾┃农民┃影视",
+      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "P4_绿豆",
-      "name": "🐼┃绿豆┃影视",
-      "api": "csp_Lvdou",
+      "key": "csp_AList",
+      "name": "小雅｜云盘",
+      "api": "csp_AList",
+      "status": "runtime-uncertain",
+      "errorType": "audit-preparation-failed",
+      "reason": "Invalid IP address: undefined"
+    },
+    {
+      "category": "jar",
+      "key": "alist",
+      "name": "🦆小鸭网盘",
+      "api": "csp_AList",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 47
+  "elapsedMs": 347
 }

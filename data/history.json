@@ -1312,5 +1312,39 @@
   "fetched": 146,
   "candidates": 268,
   "elapsed": 1470
+ },
+ {
+  "when": "2026-12-17 09:34",
+  "counts": {
+   "all": 1719,
+   "cj": 65,
+   "py": 137,
+   "js": 192,
+   "spider": 1325,
+   "other": 0,
+   "liveSources": 44
+  },
+  "grades": {
+   "fast": 2723,
+   "ok": 678,
+   "uncertain": 314,
+   "unsure": 0,
+   "slow": 108,
+   "dead": 640
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 640,
+   "slow": 108,
+   "local": 290,
+   "dup": 11415,
+   "blocked": 14,
+   "notFast": 1296,
+   "liveProbe": 49,
+   "deep": 652
+  },
+  "fetched": 146,
+  "candidates": 356,
+  "elapsed": 1421
  }
 ]

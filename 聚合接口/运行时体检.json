@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "db780c82-1d39-4e53-a483-398adaecf512",
-  "generatedAt": "2026-12-17T23:35:37.853Z",
+  "runId": "cda0b35b-2085-4139-b785-27c63b9d9cff",
+  "generatedAt": "2026-12-18T23:36:03.107Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 143,
+        "available": 149,
         "selected": 2
       },
       "js": {
-        "available": 215,
+        "available": 200,
         "selected": 2
       },
       "jar": {
-        "available": 1294,
+        "available": 1315,
         "selected": 2
       }
     },
@@ -31,26 +31,26 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_1c6b0fd055d7",
-      "name": "可可影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/可可影视.py",
+      "key": "wzxxcz_7f041f926e81",
+      "name": "小蜜蜂影院",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/小蜜蜂影院.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "wzxxcz_7bb10bb4d4d4",
-      "name": "小苹果APP",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/app/小苹果APP.py",
+      "key": "wzxxcz_157b510f395d",
+      "name": "暗黑蜜桃",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/暗黑蜜桃.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "js_007",
-      "name": "🕵‍┃特工┃影视",
+      "key": "奇优",
+      "name": " 🍩┃奇优┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -58,8 +58,8 @@
     },
     {
       "category": "js",
-      "key": "js_农民",
-      "name": "👨‍🌾┃农民┃影视",
+      "key": "nangua",
+      "name": "🎃┃南瓜┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "csp_AList",
-      "name": "小雅｜云盘",
-      "api": "csp_AList",
+      "key": "csp_Ying",
+      "name": "💮┃樱花┃动漫",
+      "api": "csp_Ying",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "alist",
-      "name": "🦆小鸭网盘",
-      "api": "csp_AList",
+      "key": "py_cctv_少儿",
+      "name": "📺央视｜少儿",
+      "api": "py_cctv_full",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
-      "reason": "Invalid IP address: undefined"
+      "reason": "JAR api class name is not recognized"
     }
   ],
-  "elapsedMs": 347
+  "elapsedMs": 45
 }

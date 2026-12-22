@@ -1,269 +1,5 @@
 [
  {
-  "when": "2026-11-21 15:41",
-  "counts": {
-   "all": 2420,
-   "cj": 38,
-   "py": 285,
-   "js": 479,
-   "spider": 1612,
-   "other": 6,
-   "liveSources": 56,
-   "channels": 7930,
-   "rawChannels": 23220
-  },
-  "grades": {
-   "fast": 1597,
-   "ok": 604,
-   "uncertain": 240,
-   "unsure": 0,
-   "slow": 138,
-   "dead": 871
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 871,
-   "slow": 138,
-   "local": 109,
-   "dup": 7063,
-   "nonTv": 67080
-  },
-  "fetched": 69,
-  "candidates": 600,
-  "elapsed": 1123
- },
- {
-  "when": "2026-11-21 15:59",
-  "counts": {
-   "all": 2333,
-   "cj": 42,
-   "py": 285,
-   "js": 476,
-   "spider": 1526,
-   "other": 4,
-   "liveSources": 58,
-   "channels": 7933,
-   "rawChannels": 23230
-  },
-  "grades": {
-   "fast": 1707,
-   "ok": 385,
-   "uncertain": 258,
-   "unsure": 0,
-   "slow": 151,
-   "dead": 1037
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1037,
-   "slow": 151,
-   "local": 217,
-   "dup": 13148,
-   "nonTv": 67210
-  },
-  "fetched": 103,
-  "candidates": 600,
-  "elapsed": 957
- },
- {
-  "when": "2026-11-21 16:15",
-  "counts": {
-   "all": 2422,
-   "cj": 31,
-   "py": 270,
-   "js": 456,
-   "spider": 1664,
-   "other": 1,
-   "liveSources": 57,
-   "channels": 7923,
-   "rawChannels": 23147
-  },
-  "grades": {
-   "fast": 1721,
-   "ok": 509,
-   "uncertain": 211,
-   "unsure": 0,
-   "slow": 61,
-   "dead": 953
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 953,
-   "slow": 61,
-   "local": 211,
-   "dup": 12571,
-   "nonTv": 67194
-  },
-  "fetched": 103,
-  "candidates": 600,
-  "elapsed": 871
- },
- {
-  "when": "2026-11-21 16:35",
-  "counts": {
-   "all": 2449,
-   "cj": 40,
-   "py": 285,
-   "js": 482,
-   "spider": 1636,
-   "other": 6,
-   "liveSources": 59,
-   "channels": 8948,
-   "rawChannels": 24923
-  },
-  "grades": {
-   "fast": 1749,
-   "ok": 510,
-   "uncertain": 209,
-   "unsure": 0,
-   "slow": 52,
-   "dead": 1018
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1018,
-   "slow": 52,
-   "local": 217,
-   "dup": 13521,
-   "nonTv": 411759
-  },
-  "fetched": 103,
-  "candidates": 600,
-  "elapsed": 1133
- },
- {
-  "when": "2026-11-21 20:42",
-  "counts": {
-   "all": 3036,
-   "cj": 60,
-   "py": 395,
-   "js": 600,
-   "spider": 1968,
-   "other": 13,
-   "liveSources": 83,
-   "channels": 13457,
-   "rawChannels": 32835
-  },
-  "grades": {
-   "fast": 2101,
-   "ok": 592,
-   "uncertain": 377,
-   "unsure": 0,
-   "slow": 76,
-   "dead": 1030
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1030,
-   "slow": 76,
-   "local": 311,
-   "dup": 14836,
-   "nonTv": 436983
-  },
-  "fetched": 134,
-  "candidates": 1634,
-  "elapsed": 1229
- },
- {
-  "when": "2026-11-22 03:45",
-  "counts": {
-   "all": 2433,
-   "cj": 35,
-   "py": 286,
-   "js": 486,
-   "spider": 1625,
-   "other": 1,
-   "liveSources": 58,
-   "channels": 9211,
-   "rawChannels": 25165
-  },
-  "grades": {
-   "fast": 1690,
-   "ok": 552,
-   "uncertain": 213,
-   "unsure": 0,
-   "slow": 63,
-   "dead": 1034
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1034,
-   "slow": 63,
-   "local": 217,
-   "dup": 13573,
-   "nonTv": 412424
-  },
-  "fetched": 105,
-  "candidates": 600,
-  "elapsed": 860
- },
- {
-  "when": "2026-11-22 04:44",
-  "counts": {
-   "all": 1681,
-   "cj": 27,
-   "py": 69,
-   "js": 404,
-   "spider": 1180,
-   "other": 1,
-   "liveSources": 43,
-   "channels": 5199,
-   "rawChannels": 15680
-  },
-  "grades": {
-   "fast": 1154,
-   "ok": 299,
-   "uncertain": 245,
-   "unsure": 0,
-   "slow": 54,
-   "dead": 727
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 727,
-   "slow": 54,
-   "local": 101,
-   "dup": 6039,
-   "nonTv": 60921
-  },
-  "fetched": 50,
-  "candidates": 600,
-  "elapsed": 759
- },
- {
-  "when": "2026-11-22 08:13",
-  "counts": {
-   "all": 3062,
-   "cj": 48,
-   "py": 397,
-   "js": 603,
-   "spider": 2013,
-   "other": 1,
-   "liveSources": 81,
-   "channels": 12357,
-   "rawChannels": 31246
-  },
-  "grades": {
-   "fast": 2224,
-   "ok": 577,
-   "uncertain": 308,
-   "unsure": 0,
-   "slow": 110,
-   "dead": 1090
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1090,
-   "slow": 110,
-   "local": 315,
-   "dup": 14983,
-   "nonTv": 91453
-  },
-  "fetched": 135,
-  "candidates": 293,
-  "elapsed": 880
- },
- {
   "when": "2026-11-22 12:11",
   "counts": {
    "all": 2779,
@@ -1482,5 +1218,39 @@
   "fetched": 146,
   "candidates": 196,
   "elapsed": 1349
+ },
+ {
+  "when": "2026-12-22 10:17",
+  "counts": {
+   "all": 1678,
+   "cj": 70,
+   "py": 137,
+   "js": 162,
+   "spider": 1309,
+   "other": 0,
+   "liveSources": 66
+  },
+  "grades": {
+   "fast": 2593,
+   "ok": 725,
+   "uncertain": 292,
+   "unsure": 0,
+   "slow": 181,
+   "dead": 619
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 619,
+   "slow": 181,
+   "local": 288,
+   "dup": 11418,
+   "blocked": 14,
+   "notFast": 1222,
+   "liveProbe": 29,
+   "deep": 666
+  },
+  "fetched": 146,
+  "candidates": 224,
+  "elapsed": 1311
  }
 ]

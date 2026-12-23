@@ -1,104 +1,5 @@
 [
  {
-  "when": "2026-11-22 12:11",
-  "counts": {
-   "all": 2779,
-   "cj": 56,
-   "py": 398,
-   "js": 380,
-   "spider": 1944,
-   "other": 1,
-   "liveSources": 77,
-   "channels": 12100,
-   "rawChannels": 26818
-  },
-  "grades": {
-   "fast": 1840,
-   "ok": 670,
-   "uncertain": 305,
-   "unsure": 0,
-   "slow": 69,
-   "dead": 958
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 958,
-   "slow": 69,
-   "local": 220,
-   "dup": 9278,
-   "nonTv": 431793
-  },
-  "fetched": 122,
-  "candidates": 311,
-  "elapsed": 831
- },
- {
-  "when": "2026-11-22 13:26",
-  "counts": {
-   "all": 2103,
-   "cj": 22,
-   "py": 295,
-   "js": 314,
-   "spider": 1472,
-   "other": 0,
-   "liveSources": 55
-  },
-  "grades": {
-   "fast": 2132,
-   "ok": 597,
-   "uncertain": 351,
-   "unsure": 0,
-   "slow": 149,
-   "dead": 1095
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1095,
-   "slow": 149,
-   "local": 273,
-   "dup": 9844,
-   "blocked": 14,
-   "notFast": 948,
-   "liveProbe": 28
-  },
-  "fetched": 142,
-  "candidates": 299,
-  "elapsed": 920
- },
- {
-  "when": "2026-11-22 14:59",
-  "counts": {
-   "all": 2040,
-   "cj": 54,
-   "py": 286,
-   "js": 323,
-   "spider": 1377,
-   "other": 0,
-   "liveSources": 61
-  },
-  "grades": {
-   "fast": 2075,
-   "ok": 754,
-   "uncertain": 336,
-   "unsure": 0,
-   "slow": 56,
-   "dead": 1105
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1105,
-   "slow": 56,
-   "local": 271,
-   "dup": 9889,
-   "blocked": 14,
-   "notFast": 1090,
-   "liveProbe": 27
-  },
-  "fetched": 142,
-  "candidates": 269,
-  "elapsed": 955
- },
- {
   "when": "2026-11-23 08:46",
   "counts": {
    "all": 2297,
@@ -1252,5 +1153,39 @@
   "fetched": 146,
   "candidates": 224,
   "elapsed": 1311
+ },
+ {
+  "when": "2026-12-23 08:23",
+  "counts": {
+   "all": 1561,
+   "cj": 53,
+   "py": 121,
+   "js": 172,
+   "spider": 1215,
+   "other": 0,
+   "liveSources": 72
+  },
+  "grades": {
+   "fast": 2362,
+   "ok": 935,
+   "uncertain": 218,
+   "unsure": 0,
+   "slow": 96,
+   "dead": 672
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 672,
+   "slow": 96,
+   "local": 305,
+   "dup": 12019,
+   "blocked": 14,
+   "notFast": 1262,
+   "liveProbe": 23,
+   "deep": 641
+  },
+  "fetched": 151,
+  "candidates": 257,
+  "elapsed": 1419
  }
 ]

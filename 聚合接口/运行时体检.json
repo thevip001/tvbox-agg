@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "d1db6c2b-b96f-442d-bf70-85a55483c0b1",
-  "generatedAt": "2026-12-23T00:24:24.537Z",
+  "runId": "3d03747b-0fad-4930-a7bf-a00b93a75c5a",
+  "generatedAt": "2026-12-24T00:16:39.050Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 121,
+        "available": 151,
         "selected": 2
       },
       "js": {
-        "available": 172,
+        "available": 163,
         "selected": 2
       },
       "jar": {
-        "available": 1215,
+        "available": 1325,
         "selected": 2
       }
     },
@@ -31,35 +31,35 @@
   "results": [
     {
       "category": "py",
-      "key": "gg4k",
-      "name": "💝分享咕咕",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/咕噜噜.py",
+      "key": "wzxxcz_6fabb7d1442e",
+      "name": "低端影视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/低端影视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "分享多多.py",
-      "name": "💝分享多多",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/dd.py",
+      "key": "wzxxcz_675c8df87926",
+      "name": "极光影视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/极光影视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "圣城影视",
-      "name": "🏰┃圣城┃影视",
-      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+      "key": "tuxiaobei_open",
+      "name": "兔小贝[cat]",
+      "api": "https://dxawi.github.io/0/cat/tuxiaobei_open.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
-      "reason": "Invalid IP address: undefined"
+      "reason": "JS site has no downloadable ext rule"
     },
     {
       "category": "js",
-      "key": "js_6V",
-      "name": "✡️六维磁力┃Js",
+      "key": "csp_XYQBiu_斗鱼",
+      "name": "🐟┃斗鱼┃直播",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "Dm84",
-      "name": "🚌巴士┃动漫",
-      "api": "csp_Dm84Guard",
+      "key": "苹果",
+      "name": "🍎┃苹果┃IJK",
+      "api": "csp_LiteApple",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "原创",
-      "name": "☀┃原创┃不卡",
-      "api": "csp_YCyz",
+      "key": "alllive",
+      "name": "📽️┃一直播┃LIVE",
+      "api": "csp_Alllive",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 196
+  "elapsedMs": 56
 }

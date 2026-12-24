@@ -1,106 +1,5 @@
 [
  {
-  "when": "2026-11-23 08:46",
-  "counts": {
-   "all": 2297,
-   "cj": 39,
-   "py": 407,
-   "js": 402,
-   "spider": 1449,
-   "other": 0,
-   "liveSources": 70
-  },
-  "grades": {
-   "fast": 2349,
-   "ok": 748,
-   "uncertain": 289,
-   "unsure": 0,
-   "slow": 81,
-   "dead": 1228
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 1228,
-   "slow": 81,
-   "local": 318,
-   "dup": 11540,
-   "blocked": 14,
-   "notFast": 1037,
-   "liveProbe": 23
-  },
-  "fetched": 144,
-  "candidates": 215,
-  "elapsed": 913
- },
- {
-  "when": "2026-11-23 14:23",
-  "counts": {
-   "all": 1880,
-   "cj": 60,
-   "py": 400,
-   "js": 177,
-   "spider": 1243,
-   "other": 0,
-   "liveSources": 65
-  },
-  "grades": {
-   "fast": 2654,
-   "ok": 921,
-   "uncertain": 295,
-   "unsure": 0,
-   "slow": 124,
-   "dead": 700
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 700,
-   "slow": 124,
-   "local": 310,
-   "dup": 11585,
-   "blocked": 14,
-   "notFast": 1298,
-   "liveProbe": 27,
-   "deep": 656
-  },
-  "fetched": 145,
-  "candidates": 224,
-  "elapsed": 1552
- },
- {
-  "when": "2026-11-24 01:12",
-  "counts": {
-   "all": 1833,
-   "cj": 44,
-   "py": 329,
-   "js": 165,
-   "spider": 1295,
-   "other": 0,
-   "liveSources": 68
-  },
-  "grades": {
-   "fast": 2631,
-   "ok": 940,
-   "uncertain": 281,
-   "unsure": 0,
-   "slow": 71,
-   "dead": 663
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 663,
-   "slow": 71,
-   "local": 321,
-   "dup": 11487,
-   "blocked": 14,
-   "notFast": 1322,
-   "liveProbe": 26,
-   "deep": 657
-  },
-  "fetched": 145,
-  "candidates": 249,
-  "elapsed": 1290
- },
- {
   "when": "2026-11-24 12:55",
   "counts": {
    "all": 1883,
@@ -1187,5 +1086,39 @@
   "fetched": 151,
   "candidates": 257,
   "elapsed": 1419
+ },
+ {
+  "when": "2026-12-24 08:15",
+  "counts": {
+   "all": 1725,
+   "cj": 86,
+   "py": 151,
+   "js": 163,
+   "spider": 1325,
+   "other": 0,
+   "liveSources": 72
+  },
+  "grades": {
+   "fast": 2692,
+   "ok": 657,
+   "uncertain": 283,
+   "unsure": 0,
+   "slow": 137,
+   "dead": 646
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 646,
+   "slow": 137,
+   "local": 298,
+   "dup": 11916,
+   "blocked": 13,
+   "notFast": 1214,
+   "liveProbe": 23,
+   "deep": 637
+  },
+  "fetched": 149,
+  "candidates": 268,
+  "elapsed": 1344
  }
 ]

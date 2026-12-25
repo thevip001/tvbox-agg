@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "ad569436-22cf-4c58-a1a3-cb140e9d20bd",
-  "generatedAt": "2026-12-25T00:10:45.787Z",
+  "runId": "fa92ff88-67fe-458c-bd9d-30d6e77496d0",
+  "generatedAt": "2026-12-25T23:58:59.331Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 153,
+        "available": 151,
         "selected": 2
       },
       "js": {
-        "available": 166,
+        "available": 159,
         "selected": 2
       },
       "jar": {
-        "available": 1291,
+        "available": 1343,
         "selected": 2
       }
     },
@@ -31,6 +31,15 @@
   "results": [
     {
       "category": "py",
+      "key": "py_久久瑟瑟",
+      "name": "久久瑟瑟",
+      "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/PY/久久瑟瑟.py",
+      "status": "runtime-uncertain",
+      "errorType": "audit-preparation-failed",
+      "reason": "Invalid IP address: undefined"
+    },
+    {
+      "category": "py",
       "key": "wzxxcz_675c8df87926",
       "name": "极光影视",
       "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/极光影视.py",
@@ -39,18 +48,9 @@
       "reason": "Invalid IP address: undefined"
     },
     {
-      "category": "py",
-      "key": "py_aigua",
-      "name": "💝分享矮瓜",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/aigua.py",
-      "status": "runtime-uncertain",
-      "errorType": "audit-preparation-failed",
-      "reason": "Invalid IP address: undefined"
-    },
-    {
       "category": "js",
-      "key": "dr_搜狗",
-      "name": "🚛┃搜狗(官)",
+      "key": "奇优",
+      "name": " 🍩┃奇优┃影视",
       "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -58,8 +58,8 @@
     },
     {
       "category": "js",
-      "key": "dr_360影视",
-      "name": "📺┃360(官) ",
+      "key": "js_大师兄",
+      "name": "🐵┃师兄┃影视",
       "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "cctv",
-      "name": "📺央视｜大全",
-      "api": "csp_CCTV",
+      "key": "cc_相声",
+      "name": "📻┃相声┃合集",
+      "api": "csp_XBPQ",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "央视经典",
-      "name": "📺央视｜经典",
-      "api": "csp_Bili",
+      "key": "cc_评书",
+      "name": "📻┃评书┃合集",
+      "api": "csp_XBPQ",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 46
+  "elapsedMs": 48
 }

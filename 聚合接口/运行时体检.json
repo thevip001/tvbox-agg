@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "fa92ff88-67fe-458c-bd9d-30d6e77496d0",
-  "generatedAt": "2026-12-25T23:58:59.331Z",
+  "runId": "53aea74b-e807-45df-a1aa-890202f6bfb7",
+  "generatedAt": "2026-12-27T23:42:25.343Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 151,
+        "available": 148,
         "selected": 2
       },
       "js": {
-        "available": 159,
+        "available": 166,
         "selected": 2
       },
       "jar": {
-        "available": 1343,
+        "available": 1415,
         "selected": 2
       }
     },
@@ -31,26 +31,26 @@
   "results": [
     {
       "category": "py",
-      "key": "py_久久瑟瑟",
-      "name": "久久瑟瑟",
-      "api": "https://raw.githubusercontent.com/Bensonliu666/tvbox-config/main/PY/久久瑟瑟.py",
+      "key": "wzxxcz_766ea3cba634",
+      "name": "河马剧场",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/河马剧场.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "wzxxcz_675c8df87926",
-      "name": "极光影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/极光影视.py",
+      "key": "wzxxcz_8f8e75196f06",
+      "name": "EcoHub影视",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/EcoHub影视🍀TG @hshsjk9.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "奇优",
-      "name": " 🍩┃奇优┃影视",
+      "key": "js_Lib",
+      "name": "🍲┃Lib┃影视",
       "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -58,31 +58,31 @@
     },
     {
       "category": "js",
-      "key": "js_大师兄",
-      "name": "🐵┃师兄┃影视",
-      "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
+      "key": "DRJS_虎牙",
+      "name": "虎牙直播(JS)",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "cc_相声",
-      "name": "📻┃相声┃合集",
-      "api": "csp_XBPQ",
+      "key": "XYQH_JOJO",
+      "name": "🍁┃久久┃影视",
+      "api": "csp_XYQHiker",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "cc_评书",
-      "name": "📻┃评书┃合集",
-      "api": "csp_XBPQ",
+      "key": "Biliych",
+      "name": "🅱哔哔┃歌曲",
+      "api": "csp_Bili",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 48
+  "elapsedMs": 62
 }

@@ -1,73 +1,5 @@
 [
  {
-  "when": "2026-11-26 10:55",
-  "counts": {
-   "all": 1604,
-   "cj": 57,
-   "py": 131,
-   "js": 189,
-   "spider": 1227,
-   "other": 0,
-   "liveSources": 66
-  },
-  "grades": {
-   "fast": 2539,
-   "ok": 708,
-   "uncertain": 383,
-   "unsure": 0,
-   "slow": 100,
-   "dead": 694
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 694,
-   "slow": 100,
-   "local": 305,
-   "dup": 11263,
-   "blocked": 14,
-   "notFast": 1338,
-   "liveProbe": 28,
-   "deep": 650
-  },
-  "fetched": 142,
-  "candidates": 248,
-  "elapsed": 1415
- },
- {
-  "when": "2026-11-27 10:50",
-  "counts": {
-   "all": 1662,
-   "cj": 54,
-   "py": 125,
-   "js": 181,
-   "spider": 1302,
-   "other": 0,
-   "liveSources": 69
-  },
-  "grades": {
-   "fast": 2587,
-   "ok": 771,
-   "uncertain": 289,
-   "unsure": 0,
-   "slow": 68,
-   "dead": 665
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 665,
-   "slow": 68,
-   "local": 317,
-   "dup": 11289,
-   "blocked": 14,
-   "notFast": 1288,
-   "liveProbe": 25,
-   "deep": 663
-  },
-  "fetched": 142,
-  "candidates": 248,
-  "elapsed": 1232
- },
- {
   "when": "2026-11-28 10:41",
   "counts": {
    "all": 1564,
@@ -1018,5 +950,39 @@
   "fetched": 149,
   "candidates": 232,
   "elapsed": 1277
+ },
+ {
+  "when": "2026-12-28 07:41",
+  "counts": {
+   "all": 1811,
+   "cj": 82,
+   "py": 148,
+   "js": 166,
+   "spider": 1415,
+   "other": 0,
+   "liveSources": 53
+  },
+  "grades": {
+   "fast": 2832,
+   "ok": 598,
+   "uncertain": 279,
+   "unsure": 0,
+   "slow": 39,
+   "dead": 649
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 649,
+   "slow": 39,
+   "local": 312,
+   "dup": 12169,
+   "blocked": 14,
+   "notFast": 1208,
+   "liveProbe": 27,
+   "deep": 635
+  },
+  "fetched": 149,
+  "candidates": 233,
+  "elapsed": 1172
  }
 ]

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "2b780105-f9b1-43d6-b87c-83145418e65a",
-  "generatedAt": "2026-12-30T01:19:49.172Z",
+  "runId": "df75905e-170b-4fae-a46c-266ceb48b4d6",
+  "generatedAt": "2026-12-31T01:06:15.872Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -12,15 +12,15 @@
     "selected": 6,
     "byCategory": {
       "py": {
-        "available": 160,
+        "available": 155,
         "selected": 2
       },
       "js": {
-        "available": 161,
+        "available": 159,
         "selected": 2
       },
       "jar": {
-        "available": 1347,
+        "available": 1262,
         "selected": 2
       }
     },
@@ -31,18 +31,18 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_8f8e75196f06",
-      "name": "EcoHub影视",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/EcoHub影视🍀TG @hshsjk9.py",
+      "key": "wzxxcz_4689dafa06ff",
+      "name": "aigua",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/aigua.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "ky4K",
-      "name": "💝分享酷影",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/酷影聚.py",
+      "key": "壹影.py",
+      "name": "💝分享壹影",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/壹影视.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
@@ -58,8 +58,8 @@
     },
     {
       "category": "js",
-      "key": "奇优",
-      "name": " 🍩┃奇优┃影视",
+      "key": "nangua",
+      "name": "🎃┃南瓜┃影视",
       "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
@@ -67,22 +67,22 @@
     },
     {
       "category": "jar",
-      "key": "csp_trj",
-      "name": "🛫┃唐人街┃飞",
-      "api": "csp_Tangrenjie",
+      "key": "欢视",
+      "name": "👓┃欢视┃多线",
+      "api": "csp_AppTT",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "P4_绿豆",
-      "name": "🐼┃绿豆┃影视",
-      "api": "csp_Lvdou",
+      "key": "米搜",
+      "name": "🦋┃米盘┃搜搜",
+      "api": "csp_MIPanSo",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 159
+  "elapsedMs": 41
 }

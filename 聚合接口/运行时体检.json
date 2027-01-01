@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "runId": "df75905e-170b-4fae-a46c-266ceb48b4d6",
-  "generatedAt": "2026-12-31T01:06:15.872Z",
+  "runId": "b72afd14-9601-41e2-b512-da1b929106c7",
+  "generatedAt": "2027-01-01T01:20:17.728Z",
   "policy": "report-only; no source is removed or downgraded by runtime audit",
   "limits": {
     "maxPerType": 2,
@@ -16,11 +16,11 @@
         "selected": 2
       },
       "js": {
-        "available": 159,
+        "available": 185,
         "selected": 2
       },
       "jar": {
-        "available": 1262,
+        "available": 1324,
         "selected": 2
       }
     },
@@ -31,58 +31,58 @@
   "results": [
     {
       "category": "py",
-      "key": "wzxxcz_4689dafa06ff",
-      "name": "aigua",
-      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/aigua.py",
+      "key": "kjai4K",
+      "name": "💝分享看AI",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/看剧ai1.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "py",
-      "key": "壹影.py",
-      "name": "💝分享壹影",
-      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/壹影视.py",
+      "key": "wzxxcz_76677bb6c0c5",
+      "name": "ikanpp",
+      "api": "https://raw.githubusercontent.com/dxyc0922/Tvbox4.x_api/refs/heads/main/脚本/ikanpp.py",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "dr_低端",
-      "name": "🔥┃低端┃Js",
-      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+      "key": "drpy_js_金牌",
+      "name": "金牌影视[js]",
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "js",
-      "key": "nangua",
-      "name": "🎃┃南瓜┃影视",
-      "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+      "key": "奇优",
+      "name": " 🍩┃奇优┃影视",
+      "api": "https://raw.githubusercontent.com/liu673cn/box/main/libs/js/drpy2.min.js",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "欢视",
-      "name": "👓┃欢视┃多线",
-      "api": "csp_AppTT",
+      "key": "csp_XYQHiker_爱看电影",
+      "name": "爱看电影(XYQH)",
+      "api": "csp_XYQHiker",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     },
     {
       "category": "jar",
-      "key": "米搜",
-      "name": "🦋┃米盘┃搜搜",
-      "api": "csp_MIPanSo",
+      "key": "csp_奇优",
+      "name": "🅱️┃奇优┃影视",
+      "api": "csp_XBPQ",
       "status": "runtime-uncertain",
       "errorType": "audit-preparation-failed",
       "reason": "Invalid IP address: undefined"
     }
   ],
-  "elapsedMs": 41
+  "elapsedMs": 51
 }

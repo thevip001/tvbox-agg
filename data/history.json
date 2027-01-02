@@ -1,39 +1,5 @@
 [
  {
-  "when": "2026-12-03 00:16",
-  "counts": {
-   "all": 1354,
-   "cj": 59,
-   "py": 135,
-   "js": 149,
-   "spider": 1011,
-   "other": 0,
-   "liveSources": 52
-  },
-  "grades": {
-   "fast": 2133,
-   "ok": 719,
-   "uncertain": 271,
-   "unsure": 0,
-   "slow": 298,
-   "dead": 838
-  },
-  "uncertain": null,
-  "dropped": {
-   "dead": 838,
-   "slow": 298,
-   "local": 288,
-   "dup": 11376,
-   "blocked": 14,
-   "notFast": 1182,
-   "liveProbe": 43,
-   "deep": 559
-  },
-  "fetched": 145,
-  "candidates": 248,
-  "elapsed": 1512
- },
- {
   "when": "2026-12-04 04:42",
   "counts": {
    "all": 1600,
@@ -984,5 +950,39 @@
   "fetched": 148,
   "candidates": 259,
   "elapsed": 1149
+ },
+ {
+  "when": "2027-01-02 09:17",
+  "counts": {
+   "all": 1650,
+   "cj": 87,
+   "py": 147,
+   "js": 171,
+   "spider": 1245,
+   "other": 0,
+   "liveSources": 59
+  },
+  "grades": {
+   "fast": 2706,
+   "ok": 526,
+   "uncertain": 272,
+   "unsure": 0,
+   "slow": 34,
+   "dead": 734
+  },
+  "uncertain": null,
+  "dropped": {
+   "dead": 734,
+   "slow": 34,
+   "local": 257,
+   "dup": 11742,
+   "blocked": 14,
+   "notFast": 1133,
+   "liveProbe": 28,
+   "deep": 650
+  },
+  "fetched": 148,
+  "candidates": 253,
+  "elapsed": 1176
  }
 ]
